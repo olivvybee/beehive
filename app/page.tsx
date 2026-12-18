@@ -9,7 +9,7 @@ const Homepage = () => (
   <>
     <InlineImage
       src="/img/avatar.jpg"
-      alt="A photo of abby, who is white and has chin length pink and purple hair, a septum piercing, and a nose ring. She's wearing a purple dress covered in bees."
+      alt="A photo of abby, who is white and has shoulder length mostly-green hair, a septum piercing, and a nose ring. She's wearing a purple dress covered in bees."
       imageWidth={128}
       imageHeight={128}
       imageClassName={styles.avatar}
@@ -21,10 +21,7 @@ const Homepage = () => (
       <p>
         I'm <a href="https://new.lgbtqia.wiki/wiki/Agender">agender</a> and my
         pronouns are{' '}
-        <Abbr title='For example: "She updated her website"'>
-          she/her
-        </Abbr>
-        .
+        <Abbr title='For example: "She updated her website"'>she/her</Abbr>.
       </p>
     </InlineImage>
     <p>
